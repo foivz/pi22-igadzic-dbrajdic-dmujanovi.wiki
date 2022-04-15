@@ -26,4 +26,6 @@ Prilikom izračuna ukupne cijene projekta potrebno je uračunati fiksne i varija
 ### Varijabilni troškovi 
 * Troškovi električne energije - 550,00 HRK/ mjesečno, prilikom izrade projekta ukupno potrešno novca na električnu energiju je 1650,00 HRK.
 
-U ukupnu cijenu izrade projekta dodani su fiksni i varijabilni troškovi, također marža izrada programskog proizvoda u iznosu od 25000,00 HRK. Ukupna cijena izrade aplikacije (NETO), uračunati troškovi i marža je "------". 
+U ukupnu cijenu izrade projekta dodani su fiksni i varijabilni troškovi, također marža izrada programskog proizvoda u iznosu od 25000,00 HRK. Ukupna cijena izrade aplikacije, uračunati troškovi i marža je "------". + PDV. 
+
+Cijena projekta sa uračunatim PDV-om je "------" 
