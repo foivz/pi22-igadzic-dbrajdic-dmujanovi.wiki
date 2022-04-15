@@ -1,4 +1,4 @@
-# e-Videotak
+# e-Videoteka
 
 ### Informacije o projektu
 
