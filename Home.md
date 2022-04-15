@@ -26,6 +26,7 @@ Aplikacija "e-Vidoteka" obuhvaća nekoliko funkcionalsnoti:
 2. Dodavanje filmova
 3. Pregled dostupnih filmova
 4. Gledanje filma
+5. Stremanje filma
 
 ***
 
@@ -40,3 +41,11 @@ Cilj videoteke je imati što veći broj dostupnih filmova za gledanje, funkciona
 ### Pregled dostupnih filmova
 
 Svakom korisniku aplikacije dostupan je pregled svih trenutno dostupnih filmova za gledanje, neovisno o tome je li korisnik registiran ili neregistiran.
+
+### Gledanje filma
+
+Registiranim korisicima omogućen je odabir dostupnih filmova, prilikom odabira filma korisnik u aplikaciji može početi gledati online film. 
+
+### Stremanje filma
+
+Svaki registrirani korisnik na zahtjev drugih korisnika korisnika može streamati film koji je objavio kao dostupan film za streamanje. Kako bi funkcionalnost streamanja bila omogućena, korisnik mora imati uključen windows service namijenjen za streamanje filmova. Ukoliko korisnik trenutno ne želi streamati filmove, funkcijom isključivanja windows servisa prestaje stremati filmove.
