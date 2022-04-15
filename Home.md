@@ -49,3 +49,13 @@ Registiranim korisicima omogućen je odabir dostupnih filmova, prilikom odabira 
 ### Stremanje filma
 
 Svaki registrirani korisnik na zahtjev drugih korisnika korisnika može streamati film koji je objavio kao dostupan film za streamanje. Kako bi funkcionalnost streamanja bila omogućena, korisnik mora imati uključen windows service namijenjen za streamanje filmova. Ukoliko korisnik trenutno ne želi streamati filmove, funkcijom isključivanja windows servisa prestaje stremati filmove.
+
+
+***
+# Korištena tehonologija i oprema
+
+* C# (.NET, WPF)
+* MySQL
+* MySQL Workbench 8.0 - za pristup i manipulaciju bazom podataka.
+* Visual Paradigm
+* Microsoft Office Word
