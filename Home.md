@@ -62,4 +62,5 @@ Svaki registrirani korisnik na zahtjev drugih korisnika korisnika može streamat
 # Saržaj
 
 [Projektna dokumentacija](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/wiki/Projektna-dokumentacija)
+
 [Tehnička dokumentacija](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/wiki/Tehni%C4%8Dka-dokumentacija) 
