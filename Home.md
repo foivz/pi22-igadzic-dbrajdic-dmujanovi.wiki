@@ -1,5 +1,3 @@
-# Home
-
 # e-Videotak
 
 ### Informacije o projektu
