@@ -28,3 +28,15 @@ Aplikacija "e-Vidoteka" obuhvaća nekoliko funkcionalsnoti:
 4. Gledanje filma
 
 ***
+
+### Prijava i registracija
+
+Svakom korisniku aplikacije nudi se mogućnost kreiranja vlastitog korisničkog računa kako bi mogao koristiti funkcionalnost gledanja online filma. Korisnik prilikom registracije unosi osnovne podatke o sebi(ime, prezime, e-mail, lozinka, nickname), također nakon obavljne registracije korisniku se omogućuje prijava u sustav. 
+
+### Dodavanje filma
+
+Cilj videoteke je imati što veći broj dostupnih filmova za gledanje, funkcionalnost uplodanja filmova dostupna je svim korisnicima neovisno o tome da li su registrirani (ili ulogirani). Također,  korisnik ima mogućnost ažurirati filmove koje je dodao u sustav brisanje već dodanih filmova iz sustava. 
+
+### Pregled dostupnih filmova
+
+Svakom korisniku aplikacije dostupan je pregled svih trenutno dostupnih filmova za gledanje, neovisno o tome je li korisnik registiran ili neregistiran.
