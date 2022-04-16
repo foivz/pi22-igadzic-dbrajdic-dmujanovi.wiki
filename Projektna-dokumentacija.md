@@ -13,11 +13,13 @@ Terminski plan aplikacije "e-Videoteka" izrađen je u aplikaciji Microsoft Proje
 
 # Proračun projekta 
 
-Sljedeća slika prikaz je raspodjele projekta na faze potrebene obrade i utrošene sate u izradu, također cijenu izrade po satu.
+Sljedeća slika prikaz je raspodjele projekta na faze potrebene obrade i utrošene sate u izradu, također cijenu izrade po satu. Izrada ove liste korišten je program MS Project Professional 2019. 
 
 ![Projekt](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Rad.png?raw=true)
 
+Generirani gantogram iz gore navedene slike.
 
+![Gantogram](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Gantogram.png?raw=true)
 ***
 Prilikom izračuna ukupne cijene projekta potrebno je uračunati fiksne i varijabilne troškove projekta. 
 
