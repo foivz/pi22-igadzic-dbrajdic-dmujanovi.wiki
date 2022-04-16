@@ -18,13 +18,13 @@ e-Videoteka je aplikacija koja će omogućiti da se na lokalnoj mreži omogući 
 
 ## Opis aplikacije
 
-Projekt je orijentiran da u jednostavnom korisničkom sučelju pruža se mogućnost prijave i registracije ili korištenja aplikacije kao nergistrirani korisnik. Svrha registracije je da se  omogući gledanje online filmova. Registrirani korisnici u jednostavnom korisničkom sučelju mogu dozvoliti streamnje filmova sa svojeg osobnog računala, dok se ne registiranim korisnicima pruža mogućnost pregleda dostupnih filmova. Dostupni filmovi nikada nisu isti, zbog promjene mogućnosti stremanja filmova sa osobnog računala. Također, uploadani filmovi moraju biti u skladu s pravilima "Pravilnik uplodanja filmova", ukoliko uplodani film prekrši pravilnik, adimnistratror ima mogućnost trajnog bananja korisnika s aplikacije. 
-Aplikacija "e-Vidoteka" obuhvaća nekoliko funkcionalsnoti: 
+Projekt je orijentiran da u jednostavnom korisničkom sučelju pruža se mogućnost prijave i registracije ili korištenja aplikacije kao neregistrirani korisnik. Svrha registracije je da se  omogući gledanje online filmova. Registrirani korisnici u jednostavnom korisničkom sučelju mogu dozvoliti streamanje filmova sa svojeg osobnog računala, dok se ne registriranim korisnicima pruža mogućnost pregleda dostupnih filmova. Dostupni filmovi nikada nisu isti, zbog promjene mogućnosti streamanja filmova sa osobnog računala. Također, uploadani filmovi moraju biti u skladu s pravilima "Pravilnik uplodanja filmova", ukoliko uplodani film prekrši pravilnik, administratror ima mogućnost trajnog bananja korisnika s aplikacije. 
+Aplikacija "e-Videoteka" obuhvaća nekoliko funkcionalnosti: 
 1. Prijava i registracija
 2. Dodavanje filmova
 3. Pregled dostupnih filmova
 4. Gledanje filma
-5. Stremanje filma
+5. Streamanje filma
 
 ***
 
@@ -38,19 +38,19 @@ Cilj videoteke je imati što veći broj dostupnih filmova za gledanje, funkciona
 
 ### Pregled dostupnih filmova
 
-Svakom korisniku aplikacije dostupan je pregled svih trenutno dostupnih filmova za gledanje, neovisno o tome je li korisnik registiran ili neregistiran.
+Svakom korisniku aplikacije dostupan je pregled svih trenutno dostupnih filmova za gledanje, neovisno o tome je li korisnik registriran ili neregistriran.
 
 ### Gledanje filma
 
-Registiranim korisicima omogućen je odabir dostupnih filmova, prilikom odabira filma korisnik u aplikaciji može početi gledati online film. 
+Registriranim korisncicma omogućen je odabir dostupnih filmova, prilikom odabira filma korisnik u aplikaciji može početi gledati online film. 
 
-### Stremanje filma
+### Streamanje filma
 
 Svaki registrirani korisnik na zahtjev drugih korisnika korisnika može streamati film koji je objavio kao dostupan film za streamanje. Kako bi funkcionalnost streamanja bila omogućena, korisnik mora imati uključen windows service namijenjen za streamanje filmova. Ukoliko korisnik trenutno ne želi streamati filmove, funkcijom isključivanja windows servisa prestaje stremati filmove.
 
 
 ***
-# Korištena tehonologija i oprema
+# Korištena tehnologija i oprema
 
 * C# (.NET, WPF)
 * MySQL
