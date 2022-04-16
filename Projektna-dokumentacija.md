@@ -13,7 +13,9 @@ Terminski plan aplikacije "e-Videoteka" izrađen je u aplikaciji Microsoft Proje
 
 # Proračun projekta 
 
-Cijena rada od 70,00 HRK po satu, dolazi se do konačne cijene razvoja i implemetiranja projekta u iznosu od "-----------" 
+Cijena rada od 70,00 HRK po satu, dolazi se do konačne cijene razvoja i implemetiranja projekta u iznosu od 58390,00 HRK.
+
+![Projekt](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Rad.png?raw=true)
 
 
 ***
