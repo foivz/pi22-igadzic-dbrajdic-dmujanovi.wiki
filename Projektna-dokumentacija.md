@@ -20,6 +20,10 @@ Sljedeća slika prikaz je raspodjele projekta na faze potrebene obrade i utroše
 Generirani gantogram iz gore navedene slike.
 
 ![Gantogram](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Gantogram.png?raw=true)
+
+Slika "Task cost overview" prikazuje fazne troškove izrade projekta. 
+
+![Task_Cost](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Cijena_faza.png?raw=true)
 ***
 Prilikom izračuna ukupne cijene projekta potrebno je uračunati fiksne i varijabilne troškove projekta. 
 
