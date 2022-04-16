@@ -13,7 +13,7 @@ Terminski plan aplikacije "e-Videoteka" izrađen je u aplikaciji Microsoft Proje
 
 # Proračun projekta 
 
-Cijena rada od 70,00 HRK po satu, dolazi se do konačne cijene razvoja i implemetiranja projekta u iznosu od 58390,00 HRK.
+Cijena rada od 70,00 HRK po satu, dolazi se do konačne cijene razvoja i implemetiranja projekta u iznosu od 58 390,00 HRK.
 
 ![Projekt](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Rad.png?raw=true)
 
@@ -22,12 +22,12 @@ Cijena rada od 70,00 HRK po satu, dolazi se do konačne cijene razvoja i impleme
 Prilikom izračuna ukupne cijene projekta potrebno je uračunati fiksne i varijabilne troškove projekta. 
 
 ### Fiksni troškovi
-* Knjigovodstveni troškovi - 500,00 HRK/ mjesečno. Ukuopna usluga knjigovodstava u izradi ovog projekta iznosi 1500,00 HRK.
-* Troškovi najamnine poslovnog prostora - 2500,00 HRK / mjesečno, odnosno u tri mjeseca izrada projekta iznosi 7500,00 HRK. 
+* Knjigovodstveni troškovi - 500,00 HRK/ mjesečno. Ukuopna usluga knjigovodstava u izradi ovog projekta iznosi 1 500,00 HRK.
+* Troškovi najamnine poslovnog prostora - 2 500,00 HRK / mjesečno, odnosno u tri mjeseca izrada projekta iznosi 7 500,00 HRK. 
 
 ### Varijabilni troškovi 
-* Troškovi električne energije - 550,00 HRK/ mjesečno, prilikom izrade projekta ukupno potrešno novca na električnu energiju je 1650,00 HRK.
+* Troškovi električne energije - 550,00 HRK/ mjesečno, prilikom izrade projekta ukupno potrešno novca na električnu energiju je 1 650,00 HRK.
 
-U ukupnu cijenu izrade projekta dodani su fiksni i varijabilni troškovi, također marža izrada programskog proizvoda u iznosu od 25000,00 HRK. Ukupna cijena izrade aplikacije, uračunati troškovi i marža je "------". + PDV. 
+U ukupnu cijenu izrade projekta dodani su fiksni i varijabilni troškovi, također marža izrada programskog proizvoda u iznosu od 2 5000,00 HRK. Ukupna cijena izrade aplikacije, uračunati troškovi i marža je "------". + PDV. 
 
 Cijena projekta sa uračunatim PDV-om je "------" 
