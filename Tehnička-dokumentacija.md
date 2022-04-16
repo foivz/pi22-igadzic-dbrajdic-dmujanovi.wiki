@@ -21,3 +21,23 @@ F08    | **Pregled dostupnih filmova** | Svaki korisnik aplikacije, neovisno o t
 F09    | **Upravljanje korisnicima** | Admin, odnosno korisnik s najvišom ulogom u aplikaciji ima mogućnost upravljanja ostalim vrstama uloga. Admin ima mogućnost dodijeljivanja ulogu recezenta, koji prema ovlastima svoje uloge imaju mogućnost recenziranja filmova. Također, administrator ima mogućnost upravljanja registriranim korisnicima. 
 F10    | **Gledanje filma** | Gledanje filma je funkcionalnost koja je dostupna samo registriranim korisnicima, odnosno korisnicima koji imaju kreiran vlastiti korisnički račun te su ulogirani u aplikaciju. Iz popisa trenutno dostupnih filmova, ulogirani korisnik ima mogućnost gledanja filma koji želi gledati.
 ## 1.4 Nefunkcionalni zahtjevi
+**Izvedba**
+* Aplikacija mora raditi bez iznimka.
+* Brza obrada korisničkih podataka.
+
+**Pouzdanost**
+* Streamanje filma je omogučeno samo kada korisnik to želi.
+* Gledanje filma je omogućeno samo registriranim korisnicima.
+
+
+
+**Dizajn**
+* User-friendly dizajn - jednostavan dizajn i lako snalaženje u aplikaciji.
+* Pomoć korisnicima kroz dodatne upute na njihov zahtjev koji je omogučen pritiskom na odgovarajuću tipku.
+
+**Sigurnost**
+* Sigurnost osobnih podataka.
+* Provjera svakog filma prilikom dodavanja kako se nebi narušavao pravilnik.
+
+
+
