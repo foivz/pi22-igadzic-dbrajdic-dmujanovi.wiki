@@ -15,10 +15,9 @@ F02    | **Prijava korisnika**      | Registrirani korisnik se prijavljuje u apl
 F03    | **Implementacija windows servisa za pružanje filma**| Korisnik koji ima aktiviran odgovarajući windows servis ima i mogućnost streamanja filmova.
 F04    | **Odobravanje novih filmova**|Ako korisnik ima ulogu recenzenta  onda ima mogućnost odobravanja film.Film će se odobriti ako je u skladu s Pravilnikom uploadanja filma te će onda bit dostupan za gledanje ,ako nije u skladu s pravilnikom recenzent odbija film te se on uklanja.
 F05    | **Dodavanje filma** | Svaki korisnik neovisno o teme dali je registriran ili ne ima mogućnost objaviti filmove koje ima pohranjene na vlastitom računalu dostupan za gledanje. 
-F06    | **Statistika filmova** | Korisnik za svoje filmove upisane u aplikaciju ima mogućnost vidjeti statistiku (koliko puta je film pogledan, koliko ljudi trenutno gleda film, itd.) 
-F07    | **Mogućnost korištenja windows servisa** | Korisnik može birati želi li da windwos servis bude uključen ili isključen, za mogućnost streamanja filma. 
-F08    | **Pregled dostupnih filmova** |  Pregled trenutno dostupnih filmova za gledanje.
-F09    | **Upravljanje korisnicima** | Administrator ima mogućnost upravljati korisnicima, dodijeliti uloge administrator ili recenzent. 
-F10    | **Gledanje filma** | Omogućuje se gledanje samo prijavljenim korisnicima dok bi svi korisnici imali pregled. 
-
+F06    | **Statistika filmova** | Za svaki film koji je upisan u aplikaciju korisnici imaju mogućnost vidjeti statistiku. Statistika predstavlja pregled statističkih podatka o filmu: koliko puta je film pogledan, koliko ljudi trenutno gleda film, te koja je ocijena filma od strane ostalih korisnika aplikacije.
+F07    | **Mogućnost korištenja windows servisa** | Svaki korisnik aplikacije, neovisno o tome da li je registriran ili ne registriran ima mogućnost dijeljenja filmova. Kako bi omogućio korisnicima da gledaju filmove koje je proglasio dostupnima, treba imati uključen odgovarajući windows servis. Ukoliko je windows servis uključen streamanje filmova je omogućeno i vice versa.
+F08    | **Pregled dostupnih filmova** | Svaki korisnik aplikacije, neovisno o tome da li je registriran ili ne registriran ima mogućnost da vidi popis filmova koji su trenutno dostupni za gledanje. Ovisno o tome koji korisnici trenutno imaju uključen windows servis koji omogućuje streamanje filma, popis dostupnih filmova u različitim vremenima bit će različit.
+F09    | **Upravljanje korisnicima** | Admin, odnosno korisnik s najvišom ulogom u aplikaciji ima mogućnost upravljanja ostalim vrstama uloga. Admin ima mogućnost dodijeljivanja ulogu recezenta, koji prema ovlastima svoje uloge imaju mogućnost recenziranja filmova. Također, administrator ima mogućnost upravljanja registriranim korisnicima. 
+F10    | **Gledanje filma** | Gledanje filma je funkcionalnost koja je dostupna samo registriranim korisnicima, odnosno korisnicima koji imaju kreiran vlastiti korisnički račun te su ulogirani u aplikaciju. Iz popisa trenutno dostupnih filmova, ulogirani korisnik ima mogućnost gledanja filma koji želi gledati.
 ## 1.4 Nefunkcionalni zahtjevi
