@@ -57,6 +57,7 @@ Svaki registrirani korisnik na zahtjev drugih korisnika korisnika može streamat
 * MySQL Workbench 8.0 - za pristup i manipulaciju bazom podataka.
 * Visual Paradigm
 * Microsoft Office Word
+* Microsoft Project Professional 2019
 
 ***
 # Saržaj
