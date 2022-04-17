@@ -1,8 +1,11 @@
 # Metodika razvoja
 Prije kretanja u sam razvoj projekta i izrade aplikacije e-Videoteke, na sastanku tima dogovoreno je da će se cjelokupan razvoj odvijati u skladu sa demingovim krugom, odnosno PDCA metodom. Grubom definicijom demingov krug jest iterativna metoda upravljanja razvojem i kontinuiranim poboljšanjem nekog procesa ili proizvoda, a sastoji se od 4 faze: Plan, Do, Check i Act. 
 
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/b304b6fd24dee53197e16e2227b34a7afaac19ee/Documentation/PDCA(Demingov%20krug).png)
 
-U skladu sa tim, odlučili smo rad na projektu podijeliti na faze. 
+Kako bismo ostvarili željene ciljeve i što kvalitetnije realizirali projekt, odlučili smo i izradu projekta podijeliti na faze pri čemu ćemo koristiti neku od metodika razvoja. Nakon provedenog istraživanja, odabrali smo odgovarajuću metodiku razvoja koja je prikladna razvoju programskog proizvoda e-videoteke. Odlučili smo se na odabir djelomično inkrementalnog modela razvoja. Smatramo da je djelomično inkrementalni model najprihvatljiviji obrazac, s obzirom da sadrži sve prednosti vodopadnog modela i potpuno inkrementalnog, dok sa druge strane kompenzira njihove nedostatke. Faze djelomično inkrementalnog modela u skladu su sa demingovim krugom na način da faza konceptualno modeliranje odnosno studija izvodljivosti odgovara fazi plan, analiza i specifikacija zahtjeva, logičko modeliranje, fizičko modeliranje i izrada odgovaraju fazama do i check, dok je isporuka i korištenje sukladna sa fazom act. Prednost ovog modela jest da se svaka faza podijeli na inkremente, a zatim iterativno radimo po inkrementima. Faze na početku modela, a to su faze konceptualno modeliranje i analiza i specifikacija korisničkih zahtjeva su faze na koje će se odvijati po vodopadnom modelu, te se kasnije na njih nećemo vraćati. Faze oblikovanja i izrade odvijat će se u manjim cjelinama kako naknadne izmjene ne bi utjecale na cjelokupni sustav, nego samo na cjelinu. Također prednost djelomično inkrementalnog modela jest što već nakon prve iteracije ćemo imati osnovni sustav koji je prošao sve funkcionalnosti, te ga kasnije kroz sljedeće inkremente nadograđujemo i poboljšavamo. Slika inkrementalnog modela ispod preuzeta je iz materijala od Prof.dr.sc.Vjeran Strahonja.
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/bc7e13dcd50f1835f1125a30d758acc5d48ce0e6/Documentation/djelomi%C4%8Dno_inkrementalni_model.png)
 
 ***
 
