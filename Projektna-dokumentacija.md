@@ -1,5 +1,8 @@
 # Metodika razvoja
+Prije kretanja u sam razvoj projekta i izrade aplikacije e-Videoteke, na sastanku tima dogovoreno je da će se cjelokupan razvoj odvijati u skladu sa demingovim krugom, odnosno PDCA metodom. Grubom definicijom demingov krug jest iterativna metoda upravljanja razvojem i kontinuiranim poboljšanjem nekog procesa ili proizvoda, a sastoji se od 4 faze: Plan, Do, Check i Act. 
 
+
+U skladu sa tim, odlučili smo rad na projektu podijeliti na faze. 
 
 ***
 
