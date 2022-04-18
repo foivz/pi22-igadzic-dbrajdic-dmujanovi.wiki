@@ -47,5 +47,7 @@ Cijena projekta sa uračunatim PDV-om je 105 050,00 HRK.
 ***
 # Ponuda 
 
-[Ponuda](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Ponuda.pdf)
+Ponuda je dostupna na sljedećoj poveznici. 
+
+### [Ponuda](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Ponuda.pdf)
 
