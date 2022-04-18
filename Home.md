@@ -18,7 +18,7 @@ e-Videoteka je aplikacija koja će omogućiti da se na lokalnoj mreži omogući 
 
 ## Opis aplikacije
 
-Projekt je orijentiran da u jednostavnom korisničkom sučelju pruža se mogućnost prijave i registracije ili korištenja aplikacije kao neregistrirani korisnik. Svrha registracije je da se  omogući gledanje online filmova. Registrirani korisnici u jednostavnom korisničkom sučelju mogu dozvoliti streamanje filmova sa svojeg osobnog računala, dok se ne registriranim korisnicima pruža mogućnost pregleda dostupnih filmova. Dostupni filmovi nikada nisu isti, zbog promjene mogućnosti streamanja filmova sa osobnog računala. Također, uploadani filmovi moraju biti u skladu s pravilima "Pravilnik uplodanja filmova", ukoliko uplodani film prekrši pravilnik, administratror ima mogućnost trajnog bananja korisnika s aplikacije. 
+Projekt je orijentiran da u jednostavnom korisničkom sučelju pruža se mogućnost prijave i registracije ili korištenja aplikacije kao neregistrirani korisnik. Svrha registracije je da se  omogući gledanje online filmova. Registrirani korisnici u jednostavnom korisničkom sučelju mogu dozvoliti streamanje filmova sa svojeg osobnog računala, dok se ne registriranim korisnicima pruža mogućnost pregleda dostupnih filmova. Dostupni filmovi nikada nisu isti, zbog promjene mogućnosti streamanja filmova sa osobnog računala. Također, uploadani filmovi moraju biti u skladu s pravilima "Pravilnik uplodanja filmova", ukoliko uplodani film prekrši pravilnik, administrator ima mogućnost trajnog bananja korisnika s aplikacije. 
 Aplikacija "e-Videoteka" obuhvaća nekoliko funkcionalnosti: 
 1. Prijava i registracija
 2. Dodavanje filmova
