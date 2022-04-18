@@ -6,8 +6,9 @@ Ovaj dokument namijenjen je prvenstveno članovima projektnog tima koji su odgov
 * Recenzent - uloga koja ima ovlasti recenzirati film, odnosno ocijeniti da li je dodani film u skladu s Pravilnikom o dijeljenju filmova.
 * Registrirani korisnik - osoba koja je izvršila registraciju u sustav, odnosno kreirala korisnički račun. Registrirani korisnik se nalazi u bazi registriranih korisnika. Registrirani korisnik ima mogućnost dijeljenja filmova, pregled dostupnih filmova, ali i gledanja filmova.
 * Neregistrirani korisnik(guest) - osoba koja koristi aplikaciju a još nije izvršila registraciju u sustav, odnosno kreirala korisnički račun. Ne registrirani korisnik ima mogućnost dijeljenja filmova, pregled dostupnih filmova, ali ne i gledanja filmova.
-## 1.3 Funkcionalni zahtjevi
 ****
+## 1.3 Funkcionalni zahtjevi
+
 Oznaka|            Naziv             | Opis funkcionalnosti
 ------| -------------------------    | --------------------
 F01   | **Registracija korisnika**       |Omogućuje registraciju svim korisnicima koji se već nisu registrirali kako bi  mogli koristiti sve mogućnosti aplikacije.Podatci koji će bit potrebni prilikom registracije su **Ime,Prezime,Nickname,E-mail,Lozinka**.
@@ -20,6 +21,7 @@ F07    | **Mogućnost korištenja windows servisa** | Svaki korisnik aplikacije,
 F08    | **Pregled dostupnih filmova** | Svaki korisnik aplikacije, neovisno o tome da li je registriran ili ne registriran ima mogućnost da vidi popis filmova koji su trenutno dostupni za gledanje. Ovisno o tome koji korisnici trenutno imaju uključen windows servis koji omogućuje streamanje filma, popis dostupnih filmova u različitim vremenima bit će različit.
 F09    | **Upravljanje korisnicima** | Admin, odnosno korisnik s najvišom ulogom u aplikaciji ima mogućnost upravljanja ostalim vrstama uloga. Admin ima mogućnost dodijeljivanja ulogu recezenta, koji prema ovlastima svoje uloge imaju mogućnost recenziranja filmova. Također, administrator ima mogućnost upravljanja registriranim korisnicima. 
 F10    | **Gledanje filma** | Gledanje filma je funkcionalnost koja je dostupna samo registriranim korisnicima, odnosno korisnicima koji imaju kreiran vlastiti korisnički račun te su ulogirani u aplikaciju. Iz popisa trenutno dostupnih filmova, ulogirani korisnik ima mogućnost gledanja filma koji želi gledati.
+****
 ## 1.4 Nefunkcionalni zahtjevi
 **Izvedba**
 * Aplikacija mora raditi bez iznimka.
