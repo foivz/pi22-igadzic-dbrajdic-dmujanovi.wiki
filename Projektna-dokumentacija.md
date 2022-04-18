@@ -43,3 +43,9 @@ Prilikom izračuna ukupne cijene projekta potrebno je uračunati fiksne i varija
 U ukupnu cijenu izrade projekta dodani su fiksni i varijabilni troškovi, također marža izrada programskog proizvoda u iznosu od 15 000,00 HRK. Ukupna cijena izrade aplikacije, uračunati troškovi i marža je 84 040,00 HRK. + PDV. 
 
 Cijena projekta sa uračunatim PDV-om je 105 050,00 HRK. 
+
+***
+# Ponuda 
+
+![Ponuda](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Ponuda.pdf)
+
