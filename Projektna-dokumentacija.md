@@ -26,9 +26,10 @@ Sljedeća slika prikaz je raspodjele projekta na faze potrebene obrade i utroše
 Slika "Task cost overview" prikazuje fazne troškove izrade projekta. 
 
 ![Task_Cost](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Cijena_faza.png?raw=true)
+
+Da bismo dobili ukupnu cijenu izrade projekta, moramo dodati još PDV, koji iznosi 14 597,50 HRK. Ukupna cijena izrade aplikacije 72 987,50 HRK PDV uključen.  
 *** 
 
-***
 # Ponuda 
 
 
