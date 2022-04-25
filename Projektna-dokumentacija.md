@@ -23,31 +23,13 @@ Sljedeća slika prikaz je raspodjele projekta na faze potrebene obrade i utroše
 
 ![Projekt](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Rad.png?raw=true)
 
-Generirani gantogram iz gore navedene slike.
-
-![Gantogram](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Gantogram.png?raw=true)
-
 Slika "Task cost overview" prikazuje fazne troškove izrade projekta. 
 
 ![Task_Cost](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Cijena_faza.png?raw=true)
-***
-Prilikom izračuna ukupne cijene projekta potrebno je uračunati fiksne i varijabilne troškove projekta. 
-
-### Fiksni troškovi
-* Knjigovodstveni troškovi - 500,00 HRK/ mjesečno. Ukuopna usluga knjigovodstava u izradi ovog projekta iznosi 1 500,00 HRK.
-* Troškovi najamnine poslovnog prostora - 2 500,00 HRK / mjesečno, odnosno u tri mjeseca izrada projekta iznosi 7 500,00 HRK. 
-
-### Varijabilni troškovi 
-* Troškovi električne energije - 550,00 HRK/ mjesečno, prilikom izrade projekta ukupno potrešno novca na električnu energiju je 1 650,00 HRK.
-
-U ukupnu cijenu izrade projekta dodani su fiksni i varijabilni troškovi, također marža izrada programskog proizvoda u iznosu od 15 000,00 HRK. Ukupna cijena izrade aplikacije, uračunati troškovi i marža je 84 040,00 HRK. + PDV. 
-
-Cijena projekta sa uračunatim PDV-om je 105 050,00 HRK. 
+*** 
 
 ***
 # Ponuda 
 
-Ponuda je dostupna na sljedećoj poveznici. 
 
-### [Ponuda](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Ponuda.pdf)
 
