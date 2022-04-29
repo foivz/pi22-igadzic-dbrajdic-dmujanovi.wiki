@@ -13,7 +13,7 @@ Oznaka|            Naziv             | Opis funkcionalnosti
 ------| -------------------------    | --------------------
 F01   | **Registracija korisnika**       |Omogućuje registraciju svim korisnicima koji se već nisu registrirali kako bi  mogli koristiti sve mogućnosti aplikacije.Podatci koji će bit potrebni prilikom registracije su **Ime,Prezime,Nickname,E-mail,Lozinka**.
 F02    | **Prijava korisnika**      | Registrirani korisnik se prijavljuje u aplikaciju preko svojeg E-maila i lozinke.
-F03    | **Implementacija windows servisa za pružanje filma**| Korisnik koji ima aktiviran odgovarajući windows servis ima i mogućnost streamanja filmova.
+F03    | **Implementacija windows servisa za pružanje filma**| Unutar Windows operacijskog sustava provjerava se u aplikaciji Service je li aktiviran servis za stremanje filma. Ukoliko servis nije uključen stremanje filma nije omogućeno, ako je servis uključen korisniku omogućuje stremanje filma sa svojeg računala.
 F04    | **Odobravanje novih filmova**|Ako korisnik ima ulogu recenzenta  onda ima mogućnost odobravanja film.Film će se odobriti ako je u skladu s Pravilnikom uploadanja filma te će onda bit dostupan za gledanje ,ako nije u skladu s pravilnikom recenzent odbija film te se on uklanja.
 F05    | **Dodavanje filma** | Svaki korisnik neovisno o teme dali je registriran ili ne ima mogućnost objaviti filmove koje ima pohranjene na vlastitom računalu dostupan za gledanje. 
 F06    | **Statistika filmova** | Za svaki film koji je upisan u aplikaciju korisnici imaju mogućnost vidjeti statistiku. Statistika predstavlja pregled statističkih podatka o filmu: koliko puta je film pogledan, koliko ljudi trenutno gleda film, te koja je ocijena filma od strane ostalih korisnika aplikacije.
