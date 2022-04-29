@@ -41,5 +41,7 @@ F10    | **Gledanje filma** | Gledanje filma je funkcionalnost koja je dostupna 
 * Sigurnost osobnih podataka.
 * Provjera svakog filma prilikom dodavanja kako se nebi narušavao pravilnik.
 
+***
+
 
 
