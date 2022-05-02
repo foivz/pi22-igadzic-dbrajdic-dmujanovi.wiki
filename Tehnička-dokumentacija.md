@@ -92,3 +92,11 @@ Dijagram aktivnosti za prijavu prikazuje aktivnosti koje se izvode prilikom prij
 Dijagram aktivnosti za upravljanje korisnicima prikazuje aktivnosti koje se izvode prilikom upravljanja korisnicima od strane administratora, odnosno dodjeljivanja/uklanjanja uloge recenzenta. U glavnoj formi za administratore, administratoru se klikom na Upravljanje korisnicima otvara forma u kojoj se nalazi popis svih korisnika. Iz tog popisa, administrator odabire korisnika kojem želi dodijeliti/ukloniti ulogu te klikne na gumb za uređivanje. Ukoliko  se u međuvremenu predomisli, klikom na gumb Odustani forma za upravljanje korisnicima se zatvara. Ukoliko stisne uredi, otvara se nova forma za uređivanje, u kojoj se nalaze podaci proslijeđenog profila koji je odabran iz popisa, te administrator ima mogućnost mijenjanja uloge korisnika. Klikom na gumb "Spremi", pohranjuju se promijene, dok se klikom na gumb Odustani administrator vraća na formu upravljanja korisnicima.
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/17a779cfe796fcffd4542b6d935230f56648de12/Documentation/dijagramAktivnostiUpravljanjeKorisnicima.jpg)
+
+
+## 2.4 Dijagrami slijeda
+
+### 2.4.1 Dijagram slijeda za registraciju
+[Dominik Mujanović]
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/5ca35414b130d555eac618ceca430818f2dedcf3/Documentation/dijagramSlijedaRegistracija.jpg)
