@@ -52,6 +52,10 @@ Kako bismo što jasnije prikazali funkcionalnosti sustava na način da ih korisn
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/358f0bb40cc2371f88b40714f2c23ddd8fd0ce3e/Documentation/eVideotekaUseCase.jpg)
 
 ## 2.2 Dijagrami klasa
+### 2.2.1 Dijagram klasa registracije
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/6c7ec07b78e4aa3180b1527d7d03704293e486c8/Documentation/DijagramKlasaRegistracija.png)
+
 
 ## 2.3 Dijagrami aktivnosti
 
