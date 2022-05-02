@@ -36,7 +36,7 @@ Da bismo dobili ukupnu cijenu izrade projekta, moramo dodati još PDV, koji izno
 
 [Ponuda je dostupna na ovoj poveznici](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Ponuda%20br.pdf)
 
-#Pravilnik e-videoteke
+# Pravilnik e-videoteke
 
 [Pravilnik je dostupan na ovoj povezinici]
 
