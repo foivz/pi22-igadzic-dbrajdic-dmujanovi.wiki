@@ -18,7 +18,7 @@ e-Videoteka je aplikacija koja će omogućiti da se na lokalnoj mreži omogući 
 
 ## Opis aplikacije
 
-Projekt je orijentiran da u jednostavnom korisničkom sučelju pruža se mogućnost prijave i registracije ili korištenja aplikacije kao neregistrirani korisnik. Svrha registracije je da se  omogući gledanje online filmova. Registrirani korisnici u jednostavnom korisničkom sučelju mogu dozvoliti streamanje filmova sa svojeg osobnog računala, dok se ne registriranim korisnicima pruža mogućnost pregleda dostupnih filmova. Dostupni filmovi nikada nisu isti, zbog promjene mogućnosti streamanja filmova sa osobnog računala. Također, uploadani filmovi moraju biti u skladu s pravilima "Pravilnik uplodanja filmova", ukoliko uplodani film prekrši pravilnik, administrator ima mogućnost trajnog bananja korisnika s aplikacije. 
+Projekt je orijentiran da u jednostavnom korisničkom sučelju pruža se mogućnost prijave i registracije ili korištenja aplikacije kao neregistrirani korisnik. Svrha registracije je da se  omogući gledanje online filmova. Registrirani korisnici u jednostavnom korisničkom sučelju mogu dozvoliti streamanje filmova sa svojeg osobnog računala, dok se ne registriranim korisnicima pruža mogućnost pregleda dostupnih filmova. Dostupni filmovi nikada nisu isti, zbog promjene mogućnosti streamanja filmova sa osobnog računala. Također, uploadani filmovi moraju biti u skladu s pravilima "Pravilnik uploadanja filmova", ukoliko uploadani film prekrši pravilnik, administrator ima mogućnost trajnog bananja korisnika s aplikacije. 
 Aplikacija "e-Videoteka" obuhvaća nekoliko funkcionalnosti: 
 1. Prijava i registracija
 2. Dodavanje filmova
@@ -30,7 +30,7 @@ Aplikacija "e-Videoteka" obuhvaća nekoliko funkcionalnosti:
 
 ### Prijava i registracija
 
-Svakom korisniku aplikacije nudi se mogućnost kreiranja vlastitog korisničkog računa kako bi mogao koristiti funkcionalnost gledanja online filma. Korisnik prilikom registracije unosi osnovne podatke o sebi(ime, prezime, e-mail, lozinka, nickname), također nakon obavljne registracije korisniku se omogućuje prijava u sustav. 
+Svakom korisniku aplikacije nudi se mogućnost kreiranja vlastitog korisničkog računa kako bi mogao koristiti funkcionalnost gledanja online filma. Korisnik prilikom registracije unosi osnovne podatke o sebi(ime, prezime, e-mail, lozinka, nickname), također nakon obavljene registracije korisniku se omogućuje prijava u sustav. 
 
 ### Dodavanje filma
 
@@ -60,7 +60,7 @@ Svaki registrirani korisnik na zahtjev drugih korisnika korisnika može streamat
 * Microsoft Project Professional 2019
 
 ***
-# Saržaj
+# Sadržaj
 
 ### [Projektna dokumentacija](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/wiki/Projektna-dokumentacija)
 
