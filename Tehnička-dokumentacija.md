@@ -11,15 +11,15 @@ Ovaj dokument namijenjen je prvenstveno članovima projektnog tima koji su odgov
 
 Oznaka|            Naziv             | Opis funkcionalnosti
 ------| -------------------------    | --------------------
-F01   | **Registracija korisnika**       |Omogućuje registraciju svim korisnicima koji se već nisu registrirali kako bi  mogli koristiti sve mogućnosti aplikacije.Podatci koji će bit potrebni prilikom registracije su **Ime,Prezime,Nickname,E-mail,Lozinka**.
+F01   | **Registracija korisnika**       |Omogućuje registraciju svim korisnicima koji se već nisu registrirali kako bi  mogli koristiti sve mogućnosti aplikacije. Podaci koji će bit potrebni prilikom registracije su **Ime,Prezime,Nickname,E-mail,Lozinka**.
 F02    | **Prijava korisnika**      | Registrirani korisnik se prijavljuje u aplikaciju preko svojeg E-maila i lozinke.
-F03    | **Implementacija windows servisa za pružanje filma**| Unutar Windows operacijskog sustava provjerava se u aplikaciji Service je li aktiviran servis za stremanje filma. Ukoliko servis nije uključen stremanje filma nije omogućeno, ako je servis uključen korisniku omogućuje stremanje filma sa svojeg računala.
-F04    | **Odobravanje novih filmova**|Ako korisnik ima ulogu recenzenta  onda ima mogućnost odobravanja film.Film će se odobriti ako je u skladu s Pravilnikom uploadanja filma te će onda bit dostupan za gledanje ,ako nije u skladu s pravilnikom recenzent odbija film te se on uklanja.
+F03    | **Implementacija windows servisa za pružanje filma**| Unutar Windows operacijskog sustava provjerava se u aplikaciji Service je li aktiviran servis za streamanje filma. Ukoliko servis nije uključen streamanje filma nije omogućeno, ako je servis uključen korisniku omogućuje stremanje filma sa svojeg računala.
+F04    | **Odobravanje novih filmova**|Ako korisnik ima ulogu recenzenta  onda ima mogućnost odobravanja film. Film će se odobriti ako je u skladu s Pravilnikom uploadanja filma te će onda bit dostupan za gledanje ,ako nije u skladu s pravilnikom recenzent odbija film te se on uklanja.
 F05    | **Dodavanje filma** | Svaki korisnik neovisno o teme dali je registriran ili ne ima mogućnost objaviti filmove koje ima pohranjene na vlastitom računalu dostupan za gledanje. 
 F06    | **Statistika filmova** | Za svaki film koji je upisan u aplikaciju korisnici imaju mogućnost vidjeti statistiku. Statistika predstavlja pregled statističkih podatka o filmu: koliko puta je film pogledan, koliko ljudi trenutno gleda film, te koja je ocijena filma od strane ostalih korisnika aplikacije.
 F07    | **Mogućnost korištenja windows servisa** | Svaki korisnik aplikacije, neovisno o tome da li je registriran ili ne registriran ima mogućnost dijeljenja filmova. Kako bi omogućio korisnicima da gledaju filmove koje je proglasio dostupnima, treba imati uključen odgovarajući windows servis. Ukoliko je windows servis uključen streamanje filmova je omogućeno i vice versa.
 F08    | **Pregled dostupnih filmova** | Svaki korisnik aplikacije, neovisno o tome da li je registriran ili ne registriran ima mogućnost da vidi popis filmova koji su trenutno dostupni za gledanje. Ovisno o tome koji korisnici trenutno imaju uključen windows servis koji omogućuje streamanje filma, popis dostupnih filmova u različitim vremenima bit će različit.
-F09    | **Upravljanje korisnicima** | Admin, odnosno korisnik s najvišom ulogom u aplikaciji ima mogućnost upravljanja ostalim vrstama uloga. Admin ima mogućnost dodijeljivanja ulogu recezenta, koji prema ovlastima svoje uloge imaju mogućnost recenziranja filmova. Također, administrator ima mogućnost upravljanja registriranim korisnicima. 
+F09    | **Upravljanje korisnicima** | Admin, odnosno korisnik s najvišom ulogom u aplikaciji ima mogućnost upravljanja ostalim vrstama uloga. Admin ima mogućnost dodjeljivanja ulogu recenzenta, koji prema ovlastima svoje uloge imaju mogućnost recenziranja filmova. Također, administrator ima mogućnost upravljanja registriranim korisnicima. 
 F10    | **Gledanje filma** | Gledanje filma je funkcionalnost koja je dostupna samo registriranim korisnicima, odnosno korisnicima koji imaju kreiran vlastiti korisnički račun te su ulogirani u aplikaciju. Iz popisa trenutno dostupnih filmova, ulogirani korisnik ima mogućnost gledanja filma koji želi gledati.
 ****
 ## 1.4 Nefunkcionalni zahtjevi
@@ -28,20 +28,20 @@ F10    | **Gledanje filma** | Gledanje filma je funkcionalnost koja je dostupna 
 * Brza obrada korisničkih podataka.
 
 **Pouzdanost**
-* Streamanje filma je omogučeno samo kada korisnik to želi.
+* Streamanje filma je omogućeno samo kada korisnik to želi.
 * Gledanje filma je omogućeno samo registriranim korisnicima.
 
 
 
 **Dizajn**
 * User-friendly dizajn - jednostavan dizajn i lako snalaženje u aplikaciji.
-* Pomoć korisnicima kroz dodatne upute na njihov zahtjev koji je omogučen pritiskom na odgovarajuću tipku.
+* Pomoć korisnicima kroz dodatne upute na njihov zahtjev koji je omogućen pritiskom na odgovarajuću tipku.
 
 **Sigurnost**
 * Sigurnost osobnih podataka.
-* Provjera svakog filma prilikom dodavanja kako se nebi narušavao pravilnik.
+* Provjera svakog filma prilikom dodavanja kako se ne bi narušavao pravilnik.
 
 ***
 
-
-
+# 2. Dijagram slučajeva korištenja
+Kako bismo što jasnije prikazali funkcionalnosti sustava na način da ih korisnik razumije, izradili smo dijagram slučajeva korištenja(eng. Use Case Diagram) koji se nalazi na slici ispod. Dijagram slučajeva korištenja opisuje što sustav radi sa motrišta vanjskog promatrača, te nije bitno kako sustav funkcionira iznutra. Sustav koji se promatra na dijagramu slučajeva korištenja prikazan je pravokutnikom. Učesnici koji se nalaze u međudjelovanju sa tim sustavom nalaze se izvan pravokutnika i to na način da se sa lijeve strane nalaze primarni, a sa desne strane sekundarni. U ovom slučaju, na lijevoj strani se nalaze učesnici guest(ne registrirani korisnik), registrirani korisnik, recenzent te administrator, dok je sa desne strane baza podataka. Primarni korisnici pokreću slučajeve korištenja da bi ostvarili neki cilj ili obavili određene poslove. Slučaj korištenja je skup akcija koje neki sustav može izvesti u međudjelovanju sa korisnicima. Veze između slučaja korištenja i korisnika prikazane su ravnom crtom. 
