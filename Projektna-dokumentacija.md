@@ -38,5 +38,5 @@ Da bismo dobili ukupnu cijenu izrade projekta, moramo dodati još PDV, koji izno
 
 # Pravilnik e-videoteke
 
-[Pravilnik je dostupan na ovoj povezinici]
+[Pravilnik je dostupan na ovoj povezinici] (https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Pravilnik%20e-videoteke.pdf)
 
