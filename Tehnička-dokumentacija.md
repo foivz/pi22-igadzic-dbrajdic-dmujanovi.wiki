@@ -100,3 +100,8 @@ Dijagram aktivnosti za upravljanje korisnicima prikazuje aktivnosti koje se izvo
 [Dominik Mujanović]
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/5ca35414b130d555eac618ceca430818f2dedcf3/Documentation/dijagramSlijedaRegistracija.jpg)
+
+
+### 2.4.1 Dijagram slijeda za prijavu
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/94cc4dbe85cb4682bda200342097aa658c545270/Documentation/dijagramSlijedaPrijava.jpg)
