@@ -95,6 +95,7 @@ Dijagram aktivnosti za upravljanje korisnicima prikazuje aktivnosti koje se izvo
 
 ### 2.3.5 Dijagram aktivnosti za dodavanje filmova
 
+Dijagram aktivnosti za dodavanje filmova prikazuje aktivnosti koje se izvode tijekom procesa dodavanje filma. Sama aktivnost započinje klikom na gumb dodaj film, nakon čega aplikacija otvara novu formu za dodavanje filma. Korisnik unosi osnovne informacije o filmu (naziv, datum, kategoriju), te lokaciju na računalu gdje je film pohranjen. Ukoliko se prilikom dodavanja filma korisnik predomisli i ne želi dodati film, klikom na gumb "Odustani" zatvara se forma za dodavanje filma. 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/6916a192be285d3c30a742797c3e778409b210b2/Documentation/dijagramAktivnostiDodajFilm.jpg)
 
 ## 2.4 Dijagrami slijeda
