@@ -62,6 +62,11 @@ Kako bismo što jasnije prikazali funkcionalnosti sustava na način da ih korisn
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/b236e0d4b779015b32721cc3e8930b691936da69/Documentation/DijagramKlasaUlogirajSe.png)
 
+### 2.2.3 Dijagram klasa za dodavanje filma
+[Dominik Brajdić]
+
+![]
+
 
 
 ## 2.3 Dijagrami aktivnosti
