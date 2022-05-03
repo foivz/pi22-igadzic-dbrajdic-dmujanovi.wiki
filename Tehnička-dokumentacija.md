@@ -65,7 +65,7 @@ Kako bismo što jasnije prikazali funkcionalnosti sustava na način da ih korisn
 ### 2.2.3 Dijagram klasa za dodavanje filma
 [Dominik Brajdić]
 
-![]
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/DodavanjeFilma.jpg)
 
 
 
