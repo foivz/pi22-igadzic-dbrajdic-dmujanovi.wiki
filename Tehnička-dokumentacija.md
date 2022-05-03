@@ -6,7 +6,7 @@ Ovaj dokument namijenjen je prvenstveno članovima projektnog tima koji su odgov
 * Recenzent - uloga koja ima ovlasti recenzirati film, odnosno ocijeniti da li je dodani film u skladu s Pravilnikom o dijeljenju filmova.
 * Registrirani korisnik - osoba koja je izvršila registraciju u sustav, odnosno kreirala korisnički račun. Registrirani korisnik se nalazi u bazi registriranih korisnika. Registrirani korisnik ima mogućnost dijeljenja filmova, pregled dostupnih filmova, ali i gledanja filmova.
 * Neregistrirani korisnik(guest) - osoba koja koristi aplikaciju a još nije izvršila registraciju u sustav, odnosno kreirala korisnički račun. Ne registrirani korisnik ima mogućnost dijeljenja filmova, pregled dostupnih filmova, ali ne i gledanja filmova.
-****
+
 ## 1.3 Funkcionalni zahtjevi
 
 Oznaka|            Naziv             | Opis funkcionalnosti
