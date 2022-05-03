@@ -93,6 +93,9 @@ Dijagram aktivnosti za upravljanje korisnicima prikazuje aktivnosti koje se izvo
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/17a779cfe796fcffd4542b6d935230f56648de12/Documentation/dijagramAktivnostiUpravljanjeKorisnicima.jpg)
 
+### 2.3.5 Dijagram aktivnosti za dodavanje filmova
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/6916a192be285d3c30a742797c3e778409b210b2/Documentation/dijagramAktivnostiDodajFilm.jpg)
 
 ## 2.4 Dijagrami slijeda
 
