@@ -113,6 +113,8 @@ Dijagram aktivnosti za dodavanje filmova prikazuje aktivnosti koje se izvode tij
 
 ### 2.3.7 Dijagram aktivnosti za odobravanje filmova
 
+Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvode prilikom recenzentovog odobravanja novog filma. Po defaultu svaki film koji se dodaje u aplikaciju ima svojstvo odobren postavljeno na false, tako dugo dok recenzent ne procijeni da je film u skladu sa Pravilnikom o dodavanju filma i promijeni to svojstvo u true (odobren). Recenzent u izborniku klikne na gumb odobravanje filmova i aplikacija mu otvori formu za popisom filmova koji se nalaze u listi čekanja za odobrenje. Recenzent iz tog popisa ima mogućnost odabrati film, te procijeniti da li je u skladu sa pravilnikom, te ukoliko jest promijeni mu svojstvo o odobren film. Ukoliko pak nije u skladu sa pravilnikom, uklanja film iz popisa filmova. Cijelo vrijeme ima mogućnost izlaska iz forme za odobravanje filmova, klikom na gumb "Odustani".
+
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/81d726c1f4c0974ab9237a0f02b9f7e5a2781067/Documentation/dijagramAktivnostiOdobravanjeFIlmova.jpg)
 
 ## 2.4 Dijagrami slijeda
