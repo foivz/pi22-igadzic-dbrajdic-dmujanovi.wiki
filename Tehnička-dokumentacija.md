@@ -41,6 +41,9 @@ F10    | **Gledanje filma** | Gledanje filma je funkcionalnost koja je dostupna 
 * Sigurnost osobnih podataka.
 * Provjera svakog filma prilikom dodavanja kako se ne bi narušavao pravilnik.
 
+## 1.5 Korisnička dokumentacija
+Na početnoj stranici aplikacije e-Videoteke svaki korisnik ima mogućnost kreiranja vlastitog računa sa kojim pristupa aplikaciji. 
+
 ***
 
 # 2. Dizajn sustava aplikacije
