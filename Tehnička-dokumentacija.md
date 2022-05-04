@@ -42,7 +42,12 @@ F10    | **Gledanje filma** | Gledanje filma je funkcionalnost koja je dostupna 
 * Provjera svakog filma prilikom dodavanja kako se ne bi narušavao pravilnik.
 
 ## 1.5 Korisnička dokumentacija
-Na početnoj stranici aplikacije e-Videoteke svaki korisnik ima mogućnost kreiranja vlastitog računa sa kojim pristupa aplikaciji. 
+Na početnoj stranici aplikacije e-Videoteke svaki korisnik ima mogućnost izbora kreiranja vlastitog računa sa kojim pristupa aplikaciji, prijave ukoliko je već postojeći korisnik ili odabira korištenja aplikacije kao gost. U cijeloj aplikaciji implementiran je help koji će korisnika voditi kroz aplikaciju pritiskom na tipku F1. Tijekom korištenja aplikacije, korisniku se mogu javiti odgovarajuće poruke sustava:
+1. Prilikom registracije: 
+* "Unos ne može biti prazan!" - Ukoliko prilikom kreiranja korisničkog profila korisnik klikne na gumb za pohraniti podatke, a bilo koje polje unosa (jedno ili više) ostavi prazno. Dakle, sva polja moraju biti popunjena.
+*  "Korisnik sa tim username-om već postoji!" - Ukoliko prilikom kreiranja korisničkog profila korisnikov odabran username već postoji u bazi korisnika, ali je korišten od strane drugog korisnika.
+*  "Lozinke se ne podudaraju!" - Ukoliko prilikom unosa lozinke u polja Lozinka i Ponovljena lozinka korisnik ne unese istu lozinku. Ova procedura je implementirana iz razloga da korisnik prilikom kreiranja profila obrati pažnju da pažljivo unese lozinku, u slučaju da greškom pritisne krivu tipku ili slično.
+* "E-mail nije odgovarajućeg formata" - Ukoliko korisnik prilikom kreiranja korisničkog profila u polje za e-mail unese neki niz znakova koji nisu odgovarajućeg oblika. (e-mail mora biti u obliku npr. ivo.ivic@foi.hr).
 
 ***
 
