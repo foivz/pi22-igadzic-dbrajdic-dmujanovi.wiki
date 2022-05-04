@@ -109,6 +109,8 @@ Dijagram aktivnosti za dodavanje filmova prikazuje aktivnosti koje se izvode tij
 
 ### 2.3.6 Dijagram aktivnosti za gledanje filmova
 
+Dijagram aktivnosti za gledanje filmova prikazuje aktivnosti koje se izvode prilikom gledanja filmova. Klikom na gumb videoteka, registriranom korisniku aplikacija otvara formu videoteka u kojoj je prikazan popis trenutno dostupnih filmova. Registrirani korisnik ima mogućnost odabrati film iz popisa i kliknuti gumb za gledanje filma, nakon čega aplikacija otvara formu preko koje će korisnik gledati odabrani film. Tijekom cijele aktivnosti korisnik ima mogućnost izlaska iz videoteke klikom na gumb "Odustani".
+
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/81d726c1f4c0974ab9237a0f02b9f7e5a2781067/Documentation/dijagramAktivnostiGledanjeFilma.jpg)
 
 ### 2.3.7 Dijagram aktivnosti za odobravanje filmova
