@@ -49,6 +49,11 @@ Na početnoj stranici aplikacije e-Videoteke svaki korisnik ima mogućnost izbor
 *  "Lozinke se ne podudaraju!" - Ukoliko prilikom unosa lozinke u polja Lozinka i Ponovljena lozinka korisnik ne unese istu lozinku. Ova procedura je implementirana iz razloga da korisnik prilikom kreiranja profila obrati pažnju da pažljivo unese lozinku, u slučaju da greškom pritisne krivu tipku ili slično.
 * "E-mail nije odgovarajućeg formata" - Ukoliko korisnik prilikom kreiranja korisničkog profila u polje za e-mail unese neki niz znakova koji nisu odgovarajućeg oblika. (e-mail mora biti u obliku npr. ivo.ivic@foi.hr).
 
+2. Prilikom prijave:
+*  "Unos ne može biti prazan!" - Ukoliko prilikom prijave u sustav korisnik klikne na gumb za prijavu, a bilo koje polje unosa (jedno ili više) ostavi prazno. Dakle, sva polja moraju biti popunjena.
+* "Korisnik ne postoji!" - Ukoliko prilikom prijave u sustav korisnik klikne na gumb za prijavu, a username koji je unio u polje za username ne postoji u bazi korisnika.
+* "Lozinka nije dobra!" - Ukoliko prilikom prijave u sustav korisnik klikne na gumb za prijavu, a lozinka koju je unio ne odgovara korisniku sa usernameom kojim se pokušava prijaviti. 
+
 ***
 
 # 2. Dizajn sustava aplikacije
