@@ -111,6 +111,10 @@ Dijagram aktivnosti za dodavanje filmova prikazuje aktivnosti koje se izvode tij
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/81d726c1f4c0974ab9237a0f02b9f7e5a2781067/Documentation/dijagramAktivnostiGledanjeFilma.jpg)
 
+### 2.3.7 Dijagram aktivnosti za odobravanje filmova
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/81d726c1f4c0974ab9237a0f02b9f7e5a2781067/Documentation/dijagramAktivnostiOdobravanjeFIlmova.jpg)
+
 ## 2.4 Dijagrami slijeda
 
 ### 2.4.1 Dijagram slijeda za registraciju
