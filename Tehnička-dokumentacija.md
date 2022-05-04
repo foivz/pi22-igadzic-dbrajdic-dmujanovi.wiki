@@ -54,6 +54,9 @@ Na početnoj stranici aplikacije e-Videoteke svaki korisnik ima mogućnost izbor
 * "Korisnik ne postoji!" - Ukoliko prilikom prijave u sustav korisnik klikne na gumb za prijavu, a username koji je unio u polje za username ne postoji u bazi korisnika.
 * "Lozinka nije dobra!" - Ukoliko prilikom prijave u sustav korisnik klikne na gumb za prijavu, a lozinka koju je unio ne odgovara korisniku sa usernameom kojim se pokušava prijaviti. 
 
+3. Prilikom dodavanja novog filma:
+* "Unos ne može biti prazan!" - Ukoliko prilikom dodavanja novog filma korisnik klikne na gumb za dodavanje, a neko od polja za unos (jedno ili više) ostavi prazno. Dakle, sva polja moraju biti popunjena. 
+
 ***
 
 # 2. Dizajn sustava aplikacije
