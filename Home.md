@@ -58,6 +58,7 @@ Svaki registrirani korisnik na zahtjev drugih korisnika korisnika može streamat
 * Visual Paradigm
 * Microsoft Office Word
 * Microsoft Project Professional 2019
+* Balsamiq cloud
 
 ***
 # Sadržaj
