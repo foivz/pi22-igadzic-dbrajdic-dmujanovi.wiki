@@ -147,6 +147,8 @@ Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvo
 
 ## 2.5 Skice aplikacije e-Videoteke
 
+U ovom podnaslovu dizajna aplikacije nalaze se skice zaslona aplikacije.
+
 * Početni zaslon - početni zaslon aplikacije osmišljen je tako da ispunjava potrebe funkcionalnosti aplikacije prilikom same inicijalizacije (to su registracija, prijava u sustav te korištenje aplikacije kao gost), ali i da bude atraktivan (dizajn sa slikom i stiliziranim gumbima).
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_inicijalizacija_aplikacije.png)
@@ -186,5 +188,9 @@ Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvo
 * Dodaj film - ukoliko korisnik odluči dodati film, klikom na dodaj film otvorit će se zaslon za dodavanje filma u kojem će unijeti sve potrebne podatke vezane uz dodavanje filma.
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_dodaj_film.png)
+
+* Gledaj film - odabirom filma iz popisa dostupnih filmova, te klikom na gumb gledaj film, otvara se forma u kojem korisnik gleda odabrani film.
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_gledaj_film.png)
 
 
