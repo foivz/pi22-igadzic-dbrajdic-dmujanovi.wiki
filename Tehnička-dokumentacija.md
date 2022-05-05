@@ -143,3 +143,36 @@ Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvo
 ### 2.4.1 Dijagram slijeda za prijavu
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/94cc4dbe85cb4682bda200342097aa658c545270/Documentation/dijagramSlijedaPrijava.jpg)
+
+
+## 2.5 Skice aplikacije e-Videoteke
+
+* Početni zaslon - početni zaslon aplikacije osmišljen je tako da ispunjava potrebe funkcionalnosti aplikacije prilikom same inicijalizacije (to su registracija, prijava u sustav te korištenje aplikacije kao gost), ali i da bude atraktivan (dizajn sa slikom i stiliziranim gumbima).
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_inicijalizacija_aplikacije.png)
+
+* Prijava - zaslon prijave osmišljen je na način da sadržava sve potrebne funkcionalnosti za prijavu, uz dodatni tekst koji će biti hiperlink na formu za registraciju, ukoliko korisnik nema kreiran račun. 
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_prijaviSe.png) 
+
+* Registracija - zaslon za registraciju omogućit će korisniku pregledno i jasno vidljiva polja za unos, kako bi kreirao vlastiti korisnički račun. 
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_registrirajse.png)
+
+* Glavna forma za administratora - ukoliko se u sustav prijavi korisnik sa ulogom administratora, dočekat će ga zaslon na slici ispod. Dizajn je također osmišljen da se na zaslonu nalazi neka slika, a pokraj gumbi koji će ispunjavati zahtjeve funkcionalnosti. Administrator će tako moći upravljati korisnicima, otvoriti videoteku ili se odjaviti. Ukoliko pritisne na gumb upravljanje korisnicima, otvorit će se forma za upravljanje korisnicima.
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_admin_pocetna.png)
+
+* Upravljanje korisnicima - forma na kojoj administrator ima pregled svih korisničkih računa u bazi korisnika, te odabirom korisnika sa liste i klikom na gumb uredi ima mogućnost uređivanja profila odabranog korisnika.
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_upravljanje_korisnicima.png)
+
+* Uredi profil - nakon klika Uredi, administrator će moći vidjeti sve podatke odabranog korisnika u novoj formi, te iz combo boxa odabrati ulogu koju želi dodijeliti odabranom korisniku.
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_uredi_korisnika.png)
+
+* Glavna forma za recenzenta - ukoliko se u sustav prijavi korisnik koji ima ulogu recenzenta, dočekat će ga forma dizajna sličnog kao glavna forma za administratora, samo sa prilagođenim funkcionalnostima. Tako dakle recenzent pred sobom ima mogućnost odobravanja filmova.
+
+
+
+
