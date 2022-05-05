@@ -181,6 +181,15 @@ U ovom podnaslovu dizajna aplikacije nalaze se skice zaslona aplikacije.
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_odobravanje_filmova.png)
 
+* Glavna forma registriranog korisnika - prilikom prijave u sustav korisnika koji ima kreiran profil, bez uloga recenzenta ili administratora, dočekat će sličan zaslon samo sa izmijenjenim funkcionalnostima.
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/bff332829c21f2ea98eb463097c79cc01d4efcd4/Documentation/skice_Registriranikorisnikglavnaforma.png)
+
+* Glavna forma za Guest-a - ukoliko korisnik na početnoj formi odabere korištenje aplikacije kao guest, skicom je predviđeno da ga dočeka sljedeći zaslon.
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/0c361e2c026726e261a58b34b35654941c016b95/Documentation/skice_guest_glavna_forma.png)
+
+
 * Videoteka - zaslon aplikacije kojem će se prilikom izrade posvetiti posebna pažnja. Na zaslonu će biti prikazani trenutno dostupni filmovi, biti omogućena funkcionalnost upravljanja windows servisom, dodavanje filma te gledanje odabranog filma sa popisa.
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_videoteka.png)
