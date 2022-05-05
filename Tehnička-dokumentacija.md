@@ -171,8 +171,20 @@ Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvo
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_uredi_korisnika.png)
 
-* Glavna forma za recenzenta - ukoliko se u sustav prijavi korisnik koji ima ulogu recenzenta, dočekat će ga forma dizajna sličnog kao glavna forma za administratora, samo sa prilagođenim funkcionalnostima. Tako dakle recenzent pred sobom ima mogućnost odobravanja filmova.
+* Glavna forma za recenzenta - ukoliko se u sustav prijavi korisnik koji ima ulogu recenzenta, dočekat će ga forma dizajna sličnog kao glavna forma za administratora, samo sa prilagođenim funkcionalnostima. Tako dakle recenzent pred sobom ima mogućnost odobravanja filmova, videoteke i odjave.
 
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_recenzent_pocetna.png)
 
+* Odobravanje filmova - ukoliko recenzent otvori formu za odobravanje filmova pred sobom će imati listu filmova koji čekaju na odobrenje, koje može odobriti ili ukloniti, ili odustati da izađe iz forme za odobravanje.
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_odobravanje_filmova.png)
+
+* Videoteka - zaslon aplikacije kojem će se prilikom izrade posvetiti posebna pažnja. Na zaslonu će biti prikazani trenutno dostupni filmovi, biti omogućena funkcionalnost upravljanja windows servisom, dodavanje filma te gledanje odabranog filma sa popisa.
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_videoteka.png)
+
+* Dodaj film - ukoliko korisnik odluči dodati film, klikom na dodaj film otvorit će se zaslon za dodavanje filma u kojem će unijeti sve potrebne podatke vezane uz dodavanje filma.
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4a52a7d86b57329491104d94a7f6e6506c6a1cec/Documentation/skice_dodaj_film.png)
 
 
