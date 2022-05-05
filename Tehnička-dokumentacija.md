@@ -63,7 +63,7 @@ Na početnoj stranici aplikacije e-Videoteke svaki korisnik ima mogućnost izbor
 ## 2.1 Arhitektura sustava
 [Dominik Brajdić]
 Slika prikazuje arhitekturu sustava. Sve što je potrebno korisnicima da koriste aplikaciju je računalo s instaliranim windowsom te stabilna internet veza.
-![] (https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Arhitektura%20sustava.jpg)
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Arhitektura%20sustava.jpg)
  
 ## 2.2 Dijagram slučajeva korištenja
 [Dominik Mujanović]
