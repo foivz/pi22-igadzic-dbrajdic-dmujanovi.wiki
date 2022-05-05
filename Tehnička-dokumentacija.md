@@ -147,7 +147,7 @@ Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvo
 
 ## 2.5 Skice aplikacije e-Videoteke
 
-U ovom podnaslovu dizajna aplikacije nalaze se skice zaslona aplikacije.
+U ovom podnaslovu dizajna aplikacije nalaze se skice zaslona aplikacije. 
 
 * Početni zaslon - početni zaslon aplikacije osmišljen je tako da ispunjava potrebe funkcionalnosti aplikacije prilikom same inicijalizacije (to su registracija, prijava u sustav te korištenje aplikacije kao gost), ali i da bude atraktivan (dizajn sa slikom i stiliziranim gumbima).
 
