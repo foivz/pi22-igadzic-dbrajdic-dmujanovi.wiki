@@ -88,6 +88,11 @@ Kako bismo što jasnije prikazali funkcionalnosti sustava na način da ih korisn
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/DodavanjeFilma.jpg)
 
+### 2.3.4 Dijagram klasa za gledanje filma
+[Dominik Brajdić]
+
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/GledanjeFilma.jpg)
+
 
 
 ## 2.4 Dijagrami aktivnosti
