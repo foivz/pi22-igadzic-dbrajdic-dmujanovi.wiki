@@ -98,6 +98,8 @@ Kako bismo što jasnije prikazali funkcionalnosti sustava na način da ih korisn
 ## 2.4 Dijagrami aktivnosti
 
 ### 2.4.1 Dijagram aktivnosti za početnu inicijalizaciju
+[Dominik Mujanović]
+
 Prilikom pokretanja aplikacije, inicijalizira se samo sučelje aplikacije nakon čega su pred korisnikom tri opcije: ulogiraj se, registriraj se i guest. Ukoliko se odluči za opciju ulogiraj se, izvršava se aktivnost otvaranja forme za ulogiravanje. Ukoliko je log in uspješan, otvara se početna forma ovisno o ulozi koju ulogiran korisnik ima. Ukoliko se korisnik odluči za registraciju, otvara se forma za registraciju te korisnik može kreirati vlastiti profil. Klikom na opciju Guest, korisnik nastavlja koristiti aplikaciju kao ne registriran korisnik.
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/e2f569f49fc23e4c395911e05a0e2f4b81d01ae8/Documentation/dijagramAktivnostiPocetnaForma.jpg)
@@ -127,12 +129,14 @@ Dijagram aktivnosti za upravljanje korisnicima prikazuje aktivnosti koje se izvo
 
 ### 2.4.5 Dijagram aktivnosti za dodavanje filmova
 [Dominik Mujanović]
+
 Dijagram aktivnosti za dodavanje filmova prikazuje aktivnosti koje se izvode tijekom procesa dodavanje filma. Sama aktivnost započinje klikom na gumb dodaj film, nakon čega aplikacija otvara novu formu za dodavanje filma. Korisnik unosi osnovne informacije o filmu (naziv, datum, kategoriju), te lokaciju na računalu gdje je film pohranjen. Ukoliko se prilikom dodavanja filma korisnik predomisli i ne želi dodati film, klikom na gumb "Odustani" zatvara se forma za dodavanje filma. 
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/6916a192be285d3c30a742797c3e778409b210b2/Documentation/dijagramAktivnostiDodajFilm.jpg)
 
 ### 2.4.6 Dijagram aktivnosti za gledanje filmova
 [Dominik Mujanović]
+
 Dijagram aktivnosti za gledanje filmova prikazuje aktivnosti koje se izvode prilikom gledanja filmova. Klikom na gumb videoteka, registriranom korisniku aplikacija otvara formu videoteka u kojoj je prikazan popis trenutno dostupnih filmova. Registrirani korisnik ima mogućnost odabrati film iz popisa i kliknuti gumb za gledanje filma, nakon čega aplikacija otvara formu preko koje će korisnik gledati odabrani film. Tijekom cijele aktivnosti korisnik ima mogućnost izlaska iz videoteke klikom na gumb "Odustani".
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/81d726c1f4c0974ab9237a0f02b9f7e5a2781067/Documentation/dijagramAktivnostiGledanjeFilma.jpg)
@@ -158,6 +162,7 @@ Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvo
 
 ## 2.6 Skice aplikacije e-Videoteke
 [Dominik Mujanović]
+
 U ovom podnaslovu dizajna aplikacije nalaze se skice zaslona aplikacije. 
 
 * Početni zaslon - početni zaslon aplikacije osmišljen je tako da ispunjava potrebe funkcionalnosti aplikacije prilikom same inicijalizacije (to su registracija, prijava u sustav te korištenje aplikacije kao gost), ali i da bude atraktivan (dizajn sa slikom i stiliziranim gumbima).
