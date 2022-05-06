@@ -120,24 +120,25 @@ Dijagram aktivnosti za prijavu prikazuje aktivnosti koje se izvode prilikom prij
 ### 2.4.4 Dijagram aktivnosti za upravljanje korisnicima
 
 [Dominik Mujanović]
+
 Dijagram aktivnosti za upravljanje korisnicima prikazuje aktivnosti koje se izvode prilikom upravljanja korisnicima od strane administratora, odnosno dodjeljivanja/uklanjanja uloge recenzenta. U glavnoj formi za administratore, administratoru se klikom na Upravljanje korisnicima otvara forma u kojoj se nalazi popis svih korisnika. Iz tog popisa, administrator odabire korisnika kojem želi dodijeliti/ukloniti ulogu te klikne na gumb za uređivanje. Ukoliko  se u međuvremenu predomisli, klikom na gumb Odustani forma za upravljanje korisnicima se zatvara. Ukoliko stisne uredi, otvara se nova forma za uređivanje, u kojoj se nalaze podaci proslijeđenog profila koji je odabran iz popisa, te administrator ima mogućnost mijenjanja uloge korisnika. Klikom na gumb "Spremi", pohranjuju se promijene, dok se klikom na gumb Odustani administrator vraća na formu upravljanja korisnicima.
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/17a779cfe796fcffd4542b6d935230f56648de12/Documentation/dijagramAktivnostiUpravljanjeKorisnicima.jpg)
 
 ### 2.4.5 Dijagram aktivnosti za dodavanje filmova
-
+[Dominik Mujanović]
 Dijagram aktivnosti za dodavanje filmova prikazuje aktivnosti koje se izvode tijekom procesa dodavanje filma. Sama aktivnost započinje klikom na gumb dodaj film, nakon čega aplikacija otvara novu formu za dodavanje filma. Korisnik unosi osnovne informacije o filmu (naziv, datum, kategoriju), te lokaciju na računalu gdje je film pohranjen. Ukoliko se prilikom dodavanja filma korisnik predomisli i ne želi dodati film, klikom na gumb "Odustani" zatvara se forma za dodavanje filma. 
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/6916a192be285d3c30a742797c3e778409b210b2/Documentation/dijagramAktivnostiDodajFilm.jpg)
 
 ### 2.4.6 Dijagram aktivnosti za gledanje filmova
-
+[Dominik Mujanović]
 Dijagram aktivnosti za gledanje filmova prikazuje aktivnosti koje se izvode prilikom gledanja filmova. Klikom na gumb videoteka, registriranom korisniku aplikacija otvara formu videoteka u kojoj je prikazan popis trenutno dostupnih filmova. Registrirani korisnik ima mogućnost odabrati film iz popisa i kliknuti gumb za gledanje filma, nakon čega aplikacija otvara formu preko koje će korisnik gledati odabrani film. Tijekom cijele aktivnosti korisnik ima mogućnost izlaska iz videoteke klikom na gumb "Odustani".
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/81d726c1f4c0974ab9237a0f02b9f7e5a2781067/Documentation/dijagramAktivnostiGledanjeFilma.jpg)
 
 ### 2.4.7 Dijagram aktivnosti za odobravanje filmova
-
+[Dominik Mujanović]
 Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvode prilikom recenzentovog odobravanja novog filma. Po defaultu svaki film koji se dodaje u aplikaciju ima svojstvo odobren postavljeno na false, tako dugo dok recenzent ne procijeni da je film u skladu sa Pravilnikom o dodavanju filma i promijeni to svojstvo u true (odobren). Recenzent u izborniku klikne na gumb odobravanje filmova i aplikacija mu otvori formu za popisom filmova koji se nalaze u listi čekanja za odobrenje. Recenzent iz tog popisa ima mogućnost odabrati film, te procijeniti da li je u skladu sa pravilnikom, te ukoliko jest promijeni mu svojstvo o odobren film. Ukoliko pak nije u skladu sa pravilnikom, uklanja film iz popisa filmova. Cijelo vrijeme ima mogućnost izlaska iz forme za odobravanje filmova, klikom na gumb "Odustani".
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/81d726c1f4c0974ab9237a0f02b9f7e5a2781067/Documentation/dijagramAktivnostiOdobravanjeFIlmova.jpg)
@@ -151,12 +152,12 @@ Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvo
 
 
 ### 2.5.1 Dijagram slijeda za prijavu
-
+[Dominik Mujanović]
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/94cc4dbe85cb4682bda200342097aa658c545270/Documentation/dijagramSlijedaPrijava.jpg)
 
 
 ## 2.6 Skice aplikacije e-Videoteke
-
+[Dominik Mujanović]
 U ovom podnaslovu dizajna aplikacije nalaze se skice zaslona aplikacije. 
 
 * Početni zaslon - početni zaslon aplikacije osmišljen je tako da ispunjava potrebe funkcionalnosti aplikacije prilikom same inicijalizacije (to su registracija, prijava u sustav te korištenje aplikacije kao gost), ali i da bude atraktivan (dizajn sa slikom i stiliziranim gumbima).
