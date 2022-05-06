@@ -76,7 +76,7 @@ Kako bismo što jasnije prikazali funkcionalnosti sustava na način da ih korisn
 ### 2.3.1 Dijagram klasa za registraciju
 [Dominik Brajdić, Dominik Mujanović]
 
-![]((https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/DijagramKlasaZaRegistraciju.jpg)
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/DijagramKlasaZaRegistraciju.jpg)
 
 ### 2.3.2 Dijagram klasa za prijavu
 [Dominik Brajdić, Dominik Mujanović]
