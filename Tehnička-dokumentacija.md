@@ -93,7 +93,10 @@ Kako bismo što jasnije prikazali funkcionalnosti sustava na način da ih korisn
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/GledanjeFilma.jpg)
 
+### 2.3.5 Dijagram klase za stremanje filma
+[Ivan Gadžić]
 
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/dijagramKlaseStremanjeFilma.jpg)
 
 ## 2.4 Dijagrami aktivnosti
 
@@ -158,6 +161,18 @@ Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvo
 ### 2.5.1 Dijagram slijeda za prijavu
 [Dominik Mujanović]
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/94cc4dbe85cb4682bda200342097aa658c545270/Documentation/dijagramSlijedaPrijava.jpg)
+
+2.5.2 Dijagram slijeda za dodavanje filma
+[Ivan Gadžić]
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/dijagramSlijedaDodavanjeFilma.jpg)
+
+2.5.3. Dijagram slijeda za gledanje filma 
+[Ivan Gadžić]
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/dijagramSlijedaGledanjeFilma.jpg)
+
+2.5.4. Dijagram slijeda za odobravanje filmova
+[Ivan Gadžić]
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/dijagramSlijedaOdobravanjeFIlmova.jpg)
 
 
 ## 2.6 Skice aplikacije e-Videoteke
