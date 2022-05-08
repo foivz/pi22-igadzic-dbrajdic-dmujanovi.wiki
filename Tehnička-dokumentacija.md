@@ -62,6 +62,7 @@ Na početnoj stranici aplikacije e-Videoteke svaki korisnik ima mogućnost izbor
 # 2. Dizajn sustava aplikacije
 ## 2.1 Arhitektura sustava
 [Dominik Brajdić]
+
 Slika prikazuje arhitekturu sustava. Sve što je potrebno korisnicima da koriste aplikaciju je računalo s instaliranim windowsom te stabilna internet veza.
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/Arhitektura%20sustava.jpg)
  
@@ -146,6 +147,7 @@ Dijagram aktivnosti za gledanje filmova prikazuje aktivnosti koje se izvode pril
 
 ### 2.4.7 Dijagram aktivnosti za odobravanje filmova
 [Dominik Mujanović]
+
 Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvode prilikom recenzentovog odobravanja novog filma. Po defaultu svaki film koji se dodaje u aplikaciju ima svojstvo odobren postavljeno na false, tako dugo dok recenzent ne procijeni da je film u skladu sa Pravilnikom o dodavanju filma i promijeni to svojstvo u true (odobren). Recenzent u izborniku klikne na gumb odobravanje filmova i aplikacija mu otvori formu za popisom filmova koji se nalaze u listi čekanja za odobrenje. Recenzent iz tog popisa ima mogućnost odabrati film, te procijeniti da li je u skladu sa pravilnikom, te ukoliko jest promijeni mu svojstvo o odobren film. Ukoliko pak nije u skladu sa pravilnikom, uklanja film iz popisa filmova. Cijelo vrijeme ima mogućnost izlaska iz forme za odobravanje filmova, klikom na gumb "Odustani".
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/81d726c1f4c0974ab9237a0f02b9f7e5a2781067/Documentation/dijagramAktivnostiOdobravanjeFIlmova.jpg)
@@ -160,18 +162,22 @@ Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvo
 
 ### 2.5.1 Dijagram slijeda za prijavu
 [Dominik Mujanović]
+
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/94cc4dbe85cb4682bda200342097aa658c545270/Documentation/dijagramSlijedaPrijava.jpg)
 
 ### 2.5.2 Dijagram slijeda za dodavanje filma
 [Ivan Gadžić]
+
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/dijagramSlijedaDodavanjeFilma.jpg)
 
 ### 2.5.3. Dijagram slijeda za gledanje filma 
 [Ivan Gadžić]
+
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/dijagramSlijedaGledanjeFilma.jpg)
 
 ### 2.5.4. Dijagram slijeda za odobravanje filmova
 [Ivan Gadžić]
+
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/dijagramSlijedaOdobravanjeFIlmova.jpg)
 
 
