@@ -180,8 +180,11 @@ Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvo
 
 ![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/dijagramSlijedaOdobravanjeFIlmova.jpg)
 
+## 2.6 ERA Model
+[Dominik Brajdić]
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/ERA_Model.png)
 
-## 2.6 Skice aplikacije e-Videoteke
+## 2.7 Skice aplikacije e-Videoteke
 [Dominik Mujanović]
 
 U ovom podnaslovu dizajna aplikacije nalaze se skice zaslona aplikacije. 
