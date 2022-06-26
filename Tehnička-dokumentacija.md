@@ -97,7 +97,7 @@ Kako bismo što jasnije prikazali funkcionalnosti sustava na način da ih korisn
 ### 2.3.5 Dijagram klase za stremanje filma
 [Ivan Gadžić]
 
-![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/dijagramKlaseStremanjeFilma.jpg)
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/master/Documentation/classDijagramStremanjeFIlma.jpg?raw=true)
 
 ## 2.4 Dijagrami aktivnosti
 
