@@ -53,12 +53,13 @@ Svaki registrirani korisnik na zahtjev drugih korisnika korisnika može streamat
 # Korištena tehnologija i oprema
 
 * C# (.NET, WPF)
-* MySQL
-* MySQL Workbench 8.0 - za pristup i manipulaciju bazom podataka.
+* Microsoft SQL Server Management Studio 18 - za pristup i manipulaciju bazom podataka.
 * Visual Paradigm
 * Microsoft Office Word
 * Microsoft Project Professional 2019
 * Balsamiq cloud
+* HTML Help workshop
+* Visual Studio 2019/2022
 
 ***
 # Sadržaj
