@@ -255,7 +255,14 @@ Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvo
 
 ## 2.10 Statistika
 
-// tu ide tekst za statistiku //
+### 2.10.1 Model podataka statistika
+[Dominik Mujanović]
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/c59366d7f8d7d5ae18872c1d836af465703373b0/Documentation/statistikapodaci.jpg)
+
+### 2.10.2 Dijagram aktivnosti za statistiku
+[Dominik Mujanović]
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/c59366d7f8d7d5ae18872c1d836af465703373b0/Documentation/dijagramaktivnostistatistika.jpg)
+
 
 
 ## 2.11 ERA Model
