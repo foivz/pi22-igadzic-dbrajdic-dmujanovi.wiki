@@ -257,7 +257,7 @@ Dijagram aktivnosti za odobravanje filmova prikazuje koje se sve aktivnosti izvo
 
 ### 2.10.1 Dijagram klasa statistika
 
-https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4e0d88b3b9a94e272ed162ca965931b6ed36db8c/Documentation/dijagramklasastatistika.jpg
+![](https://github.com/foivz/pi22-igadzic-dbrajdic-dmujanovi/blob/4e0d88b3b9a94e272ed162ca965931b6ed36db8c/Documentation/dijagramklasastatistika.jpg)
 
 ### 2.10.2 Model podataka statistika
 [Dominik Mujanović]
